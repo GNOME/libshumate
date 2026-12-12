@@ -185,7 +185,7 @@ shumate_vector_sprite_sheet_add_sprite (ShumateVectorSpriteSheet *self,
  *
  * Adds a page to the spritesheet.
  *
- * See <https://maplibre.org/maplibre-gl-js-docs/style-spec/sprite/> for
+ * See <https://maplibre.org/maplibre-style-spec/sprite/> for
  * details about the spritesheet format. Most stylesheets provide these files
  * along with the main style JSON.
  *

@@ -93,7 +93,7 @@ static GParamSpec *properties [N_PROPS];
  * The stylesheet should contain a list of tile sources. Tiles will be
  * downloaded using [class@TileDownloader]s.
  *
- * See the [MapLibre Style Specification](https://maplibre.org/maplibre-gl-js-docs/style-spec/)
+ * See the [MapLibre Style Specification](https://maplibre.org/maplibre-style-spec/)
  * for details on @style_json, but be aware that libshumate does not support
  * every feature of the specification.
  *
@@ -226,7 +226,7 @@ shumate_vector_renderer_class_init (ShumateVectorRendererClass *klass)
   /**
    * ShumateVectorRenderer:style-json:
    *
-   * A map style, in [Mapbox Style Specification](https://docs.mapbox.com/mapbox-gl-js/style-spec/)
+   * A map style, in [Mapbox Style Specification](https://maplibre.org/maplibre-style-spec/o)
    * format.
    *
    * Note that not all features of the specification are supported.
