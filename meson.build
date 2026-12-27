@@ -62,7 +62,7 @@ sqlite_req = '>= 1.12.0'
 introspection_req = '>= 0.6.3'
 vala_req = '>= 0.11.0'
 json_glib_req = '>= 1.6'
-gtk_req = '>= 4.14'
+gtk_req = '>= 4.24'
 
 glib_dep = dependency('glib-2.0', version: glib_req)
 gobject_dep = dependency('gobject-2.0', version: glib_req)
