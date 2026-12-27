@@ -779,6 +779,9 @@ shumate_map_layer_snapshot (GtkWidget *widget, GtkSnapshot *snapshot)
 
   gtk_snapshot_translate (snapshot, &GRAPHENE_POINT_INIT (-width / 2.0, -height / 2.0));
 
+  // set snapping to avoid seams on fractional scales
+  gtk_snapshot_set_snap (snapshot, GSK_RECT_SNAP_ROUND);
+
   g_hash_table_iter_init (&iter, self->tile_children);
 
   while (g_hash_table_iter_next (&iter, &key, &value))
